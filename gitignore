@@ -1,0 +1,11 @@
+# Packet Tracer 임시/백업 파일
+*.pkt.bak
+*.pka
+
+# OS 관련
+.DS_Store
+Thumbs.db
+
+# 편집기 관련
+.vscode/
+*.swp
